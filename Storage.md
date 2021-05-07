@@ -2,4 +2,4 @@ MySQL - Table layout
 
 # Tables
 ## Profiles
-UUID (PK) (`VARCHAR(16)`) / Join date (LONG) / Discord ID (`VARCHAR(32)`)
+UUID (PK) (`VARCHAR(36)`) / Join date (TEXT) #store as long# / Discord ID (`VARCHAR(32)`)
