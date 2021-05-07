@@ -29,10 +29,8 @@ Bot actions upon confirmation:
 `Include lock function to avoid unwanted spam.
 If an account is already linked, alert them that it will be kicked from the discord server to accommodate the change.`
 ## Discord commands
-### !stats
-View
-1. Join date
-2. Play time
+### .reply (mod-only)
+### .onlineplayers (mod-only)
 # In game system
 ## Discord verification
 ### Message
